@@ -1,6 +1,6 @@
-[![Ember Reef on make.fun](https://make.fun/bounty/best-arcade-game-20261201-2000/badge.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![Ember Reef leaderboard](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard/badge.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard)
-[![Play Ember Reef](https://make.fun/bounty/best-arcade-game-20261201-2000/play/badge.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![Ember Reef on make.fun](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![Ember Reef leaderboard](https://make.fun/badge/best-arcade-game-20261201-2000/kui123456789/makefun-arcade-game/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard)
+[![Ember Reef reward](https://make.fun/badge/best-arcade-game-20261201-2000/kui123456789/makefun-arcade-game/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
 
 # Ember Reef
 
